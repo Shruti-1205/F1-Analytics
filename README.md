@@ -4,6 +4,8 @@ An end-to-end analytics project on 75 years of Formula 1 data. Raw Kaggle CSVs a
 
 The project started as a PostgreSQL coursework submission (DMQL) and was ported to a modern analytics stack for performance and portability.
 
+**[Open the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNjJlNDQ2MzgtMzFkYy00MmFkLTg3NDYtOWFjMGM1Y2EyMDk0IiwidCI6Ijk2NDY0YThhLWY4ZWQtNDBiMS05OWUyLTVmNmI1MGEyMDI1MCIsImMiOjN9&embedImagePlaceholder=true&pageName=2c3f041043a6942a04a0)** (Power BI public embed, no login required)
+
 ## Stack
 
 DuckDB, Python, Parquet, Power BI, DAX.
