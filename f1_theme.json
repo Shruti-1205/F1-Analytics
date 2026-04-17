@@ -1,0 +1,31 @@
+{
+  "name": "F1 Analytics",
+  "dataColors": [
+    "#E10600",
+    "#15151E",
+    "#00D2BE",
+    "#FF8700",
+    "#0090FF",
+    "#DC0000",
+    "#006F62",
+    "#FFF500",
+    "#5B2E91",
+    "#B6BABD"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#15151E",
+  "tableAccent": "#E10600",
+  "good": "#0E7C3A",
+  "neutral": "#F2B827",
+  "bad": "#E10600",
+  "maximum": "#E10600",
+  "center": "#F2B827",
+  "minimum": "#0E7C3A",
+  "textClasses": {
+    "title":        { "fontSize": 16, "fontFace": "Segoe UI Semibold", "color": "#15151E" },
+    "header":       { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#15151E" },
+    "label":        { "fontSize": 11, "fontFace": "Segoe UI",          "color": "#15151E" },
+    "callout":      { "fontSize": 36, "fontFace": "Segoe UI Semibold", "color": "#E10600" },
+    "largeTitle":   { "fontSize": 22, "fontFace": "Segoe UI Semibold", "color": "#15151E" }
+  }
+}

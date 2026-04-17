@@ -1,0 +1,16 @@
+# Build outputs (reproducible via build_pipeline.py)
+f1.duckdb
+parquet_exports/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

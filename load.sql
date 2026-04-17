@@ -1,0 +1,13 @@
+\copy circuits              FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/circuits.csv'              WITH CSV HEADER NULL '';
+\copy constructors          FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/constructors.csv'          WITH CSV HEADER NULL '';
+\copy drivers               FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/drivers.csv'               WITH CSV HEADER NULL '';
+\copy status                FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/status.csv'                WITH CSV HEADER NULL '';
+\copy races                 FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/races.csv'                 WITH CSV HEADER NULL '';
+\copy constructor_results   FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/constructor_results.csv'   WITH CSV HEADER NULL '';
+\copy constructor_standings FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/constructor_standings.csv' WITH CSV HEADER NULL '';
+\copy driver_standings      FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/driver_standings.csv'      WITH CSV HEADER NULL '';
+\copy lap_times             FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/lap_times.csv'             WITH CSV HEADER NULL '';
+\copy pit_stops             FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/pit_stops.csv'             WITH CSV HEADER NULL '';
+\copy qualifying            FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/qualifying.csv'            WITH CSV HEADER NULL '';
+\copy results               FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/results.csv'               WITH CSV HEADER NULL '';
+\copy sprint_results        FROM 'c:/Users/shrut/Downloads/Final_Project_DMQL/cleaned_data/sprint_results.csv'        WITH CSV HEADER NULL '';
